@@ -1,0 +1,3 @@
+/home/jperez/Descargas/practicaV4/backend/build/CMakeFiles/servidor.dir
+/home/jperez/Descargas/practicaV4/backend/build/CMakeFiles/edit_cache.dir
+/home/jperez/Descargas/practicaV4/backend/build/CMakeFiles/rebuild_cache.dir
